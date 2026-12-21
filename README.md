@@ -1,9 +1,5 @@
 <p align="center">
-  <img src="assets/profile-banner.png" alt="Ahsan Hajvari — Mobile and Full-Stack Developer" width="100%">
-</p>
-
-<p align="center">
-  <img src="assets/profile-mascot-divider.gif" alt="Animated cat mascot peeking over a colorful divider" width="100%">
+  <img src="assets/profile-hero.gif" alt="Animated developer banner with an active chart and moving neon signal" width="100%">
 </p>
 
 <p align="center">
