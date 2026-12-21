@@ -3,6 +3,10 @@
 </p>
 
 <p align="center">
+  <img src="assets/profile-mascot-divider.gif" alt="Animated cat mascot peeking over a colorful divider" width="100%">
+</p>
+
+<p align="center">
   <strong>Mobile & Full-Stack Developer</strong><br>
   Building mobile apps, web portals, and APIs with React Native, Kotlin, and ASP.NET Core.
 </p>
