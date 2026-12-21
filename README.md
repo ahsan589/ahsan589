@@ -1,31 +1,37 @@
-# Ahsan Hajvari
-
-**Mobile & Full-Stack Developer** · React Native · Kotlin · ASP.NET Core · Oracle
-
-I build mobile apps, web portals, and APIs with a focus on useful products and clear user experiences.
-
-- **Mobile:** React Native, Expo, Kotlin, Jetpack Compose
-- **Backend:** ASP.NET Core, REST APIs
-- **Data:** Oracle, Firebase
-- **Portfolio:** [my-portfolio-self-two-11.vercel.app](https://my-portfolio-self-two-11.vercel.app/)
-
-## App showcase
-
 <p align="center">
-  <img src="assets/featured-apps-slider.gif" alt="Animated preview of PlaySpot, Printify Hub, and Crypto Market Analysis" width="800">
+  <img src="assets/profile-banner.png" alt="Ahsan Hajvari — Mobile and Full-Stack Developer" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://github.com/ahsan589/PlaySpot---Smart-Sports-Gaming-Ground-Booking-App">PlaySpot</a> ·
-  <a href="https://github.com/ahsan589/Printify-Hub">Printify Hub</a> ·
-  <a href="https://github.com/ahsan589/react-native-crypto-market-analysis">Crypto Market Analysis</a>
+  <strong>Mobile & Full-Stack Developer</strong><br>
+  Building mobile apps, web portals, and APIs with React Native, Kotlin, and ASP.NET Core.
 </p>
 
-## Selected projects
+<p align="center">
+  <a href="https://my-portfolio-self-two-11.vercel.app/">Portfolio</a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/ahsan589?tab=repositories">Projects</a>
+</p>
+
+## Featured work
+
+<p align="center">
+  <img src="assets/featured-apps-slider.gif" alt="Animated showcase of my PlaySpot, Printify Hub, and Crypto Market Analysis apps" width="800">
+</p>
+
+<p align="center">
+  <a href="https://github.com/ahsan589/PlaySpot---Smart-Sports-Gaming-Ground-Booking-App"><strong>PlaySpot</strong></a> — Venue discovery and booking<br>
+  <a href="https://github.com/ahsan589/Printify-Hub"><strong>Printify Hub</strong></a> — Product catalog for print businesses<br>
+  <a href="https://github.com/ahsan589/react-native-crypto-market-analysis"><strong>Crypto Market Analysis</strong></a> — Cryptocurrency market insights
+</p>
+
+## What I work with
+
+| Mobile & Android | Web & APIs | Data & Services |
+| --- | --- | --- |
+| React Native, Expo, Kotlin, Jetpack Compose | ASP.NET Core, REST APIs, TypeScript, JavaScript | Oracle, Firebase |
+
+## More projects
 
 - [MoodTunes](https://github.com/ahsan589/MoodTunes-App) — Mood based music recommendations using facial expression analysis.
 - [AI Cryptocurrency Price Predictor](https://github.com/ahsan589/AI-Based-Cryptocurrency-Price-Predictor) — A machine learning project for cryptocurrency price prediction.
-
-## Technologies
-
-`React Native` `Expo` `Kotlin` `Jetpack Compose` `TypeScript` `JavaScript` `ASP.NET Core` `REST APIs` `Oracle` `Firebase`
